@@ -1,0 +1,28 @@
+path: /Users/apple/Documents/yolo/yolo_project/dataset
+train: images/train
+val: images/val
+
+names:
+  0: bag
+  1: book
+  2: bottle
+  3: box
+  4: brush
+  5: charger
+  6: clip
+  7: cube
+  8: earbuds
+  9: key
+  10: kitkat
+  11: knife
+  12: minimalist cream
+  13: money
+  14: pen
+  15: powerbank
+  16: ring
+  17: scraf
+  18: specks
+  19: spoon
+  20: tiffinbox
+  21: watch
+
