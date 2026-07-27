@@ -110,7 +110,7 @@ The trained model successfully detects multiple objects simultaneously while mai
 
  Installation
 Clone the Repository
-git clone https://github.com/Ekta2420/Yolo-Object-Detection-YOLOv8.git
+git clone https://github.com/Ekta2420/Yolo-Object-Detection.git
 Navigate to the Project Directory
 cd Real-Time-Object-Detection-YOLOv8
 Install Dependencies
